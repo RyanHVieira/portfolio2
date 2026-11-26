@@ -31,10 +31,19 @@ export default function Contact() {
             rel="noopener noreferrer"
             aria-label={t('contact.gmailAriaLabel')}
           >
-            <img
-              src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/google.svg"
-              alt={t('contact.gmailAriaLabel')}
-            />
+            <svg
+              className="contact-email-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.9"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
+              <path d="m3.5 6.5 8.5 6.2 8.5-6.2" />
+            </svg>
           </a>
         </div>
         <div className="contact-badge">

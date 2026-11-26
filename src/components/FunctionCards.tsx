@@ -1,12 +1,13 @@
 import { useState, useEffect } from "react";
 import { createPortal } from "react-dom";
 import type { ProjectFunction } from "../data/projects";
-import { coplaceFunctions } from "../data/projects";
+import { coplaceFunctions, webFinalFunctions } from "../data/projects";
 import { useTranslation, useTranslationObject } from "../i18n/useTranslation";
 import "../styles/ProjectDetail.css";
 
 const defaultProjectFunctions: Record<string, ProjectFunction[]> = {
   coplace: coplaceFunctions,
+  "web-final": webFinalFunctions,
 };
 
 interface FunctionCardsProps {
@@ -59,12 +60,7 @@ export default function FunctionCards({ slug }: FunctionCardsProps) {
 
   if (functions.length === 0) {
     return (
-      <p style={{
-        textAlign: 'center',
-        color: '#888',
-        fontStyle: 'italic',
-        marginTop: '2rem'
-      }}>
+      <p className="project-no-functions">
         {t('projectDetail.noFunctions') !== 'projectDetail.noFunctions'
           ? t('projectDetail.noFunctions')
           : 'Nenhuma funcionalidade disponível para este projeto.'}
@@ -73,6 +69,7 @@ export default function FunctionCards({ slug }: FunctionCardsProps) {
   }
 
   const selectedFunc = selectedImageIndex !== null ? functions[selectedImageIndex] : null;
+  const formatCounter = (num: number) => String(num).padStart(2, "0");
 
   const modalNode = selectedFunc && selectedImageIndex !== null ? (
     <div className="image-modal-overlay" onClick={() => setSelectedImageIndex(null)}>
@@ -80,7 +77,7 @@ export default function FunctionCards({ slug }: FunctionCardsProps) {
         <div className="modal-header">
           <div className="modal-title-group">
             <span className="modal-counter">
-              0{selectedImageIndex + 1} / 0{functions.length}
+              {formatCounter(selectedImageIndex + 1)} / {formatCounter(functions.length)}
             </span>
             <h3 className="modal-title">{selectedFunc.title}</h3>
           </div>
@@ -91,7 +88,10 @@ export default function FunctionCards({ slug }: FunctionCardsProps) {
               ? t('projectDetail.closeModal')
               : 'Fechar'}
           >
-            ✕
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
           </button>
         </div>
 
@@ -102,7 +102,9 @@ export default function FunctionCards({ slug }: FunctionCardsProps) {
             disabled={selectedImageIndex === 0}
             aria-label="Anterior"
           >
-            ◀
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="m15 18-6-6 6-6" />
+            </svg>
           </button>
 
           <div className="modal-image-wrapper">
@@ -119,7 +121,9 @@ export default function FunctionCards({ slug }: FunctionCardsProps) {
             disabled={selectedImageIndex === functions.length - 1}
             aria-label="Próximo"
           >
-            ▶
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="m9 18 6-6-6-6" />
+            </svg>
           </button>
         </div>
 
@@ -137,7 +141,7 @@ export default function FunctionCards({ slug }: FunctionCardsProps) {
           <div key={func.id ?? index} className="function-card-item">
             <div className="function-card-content">
               <div className="function-card-header">
-                <span className="function-card-badge">0{index + 1}</span>
+                <span className="function-card-badge">{formatCounter(index + 1)}</span>
                 <h3 className="function-card-title">{func.title}</h3>
               </div>
               <p className="function-card-desc">{func.description}</p>
@@ -156,7 +160,15 @@ export default function FunctionCards({ slug }: FunctionCardsProps) {
                 className="function-card-img"
                 loading="lazy"
               />
-              <span className="function-card-zoom-hint">🔍 Expandir</span>
+              <span className="function-card-zoom-hint">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M15 3h6v6" />
+                  <path d="m21 3-7 7" />
+                  <path d="M9 21H3v-6" />
+                  <path d="m3 21 7-7" />
+                </svg>
+                <span>Expandir</span>
+              </span>
             </div>
           </div>
         ))}

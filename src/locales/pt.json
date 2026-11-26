@@ -46,12 +46,14 @@
     "backLinkAlt": "← Voltar",
     "noFunctions": "Nenhuma funcionalidade disponível para este projeto.",
     "viewScreenshot": "Clique para ampliar a imagem",
-    "closeModal": "Fechar"
+    "closeModal": "Fechar",
+    "viewRepo": "Ver no GitHub",
+    "visitSite": "Visitar e testar o site"
   },
   "projects": {
     "coplace": {
       "title": "CoPlace",
-      "description": "Plataforma colaborativa para criação de Pixel Art em tempo real. Os usuários podem se autenticar, explorar ou criar salas personalizadas através de slugs, e desenhar juntos em um canvas interativo com paleta de cores completa.",
+      "description": "Plataforma colaborativa para criação de Pixel Art em tempo real com salas personalizadas e canvas interativo.",
       "functions": [
         {
           "id": 1,
@@ -75,6 +77,46 @@
           "id": 4,
           "title": "Canvas Colaborativo e Paleta de Cores",
           "description": "Grade de pixels interativa em tempo real com paleta de cores diversificada, permitindo múltiplos participantes criarem pixel art de forma sincronizada.",
+          "image": "/projects/coplace/Canva.png"
+        }
+      ]
+    },
+    "projetoweb2": {
+      "title": "ProjetoWeb2",
+      "description": "Sistema de controle de estoque desenvolvido com back-end em C# e interface em React."
+    },
+    "ecommerce": {
+      "title": "Ecommerce",
+      "description": "Projeto de e-commerce desenvolvido para aprimorar conhecimentos e arquitetura em Spring Boot."
+    },
+    "cs2-storage": {
+      "title": "CS2 Storage",
+      "description": "Bot de inventário para automatizar o processo de guardar skins nas unidades de armazenamento do CS2."
+    },
+    "instagram-debloater": {
+      "title": "Instagram Debloater",
+      "description": "Extensão Chromium focada em reduzir recomendações algorítmicas e distrações no Instagram de desktop."
+    },
+    "web-final": {
+      "title": "Web Final",
+      "description": "Aplicação web publicada na Vercel para visualização e testes interativos diretamente no navegador.",
+      "functions": [
+        {
+          "id": 1,
+          "title": "Tela Principal",
+          "description": "Substitua este placeholder pela captura de tela da página inicial do projeto.",
+          "image": "/projects/coplace/Canva.png"
+        },
+        {
+          "id": 2,
+          "title": "Funcionalidade 02",
+          "description": "Substitua este placeholder pela captura de tela da segunda funcionalidade do projeto.",
+          "image": "/projects/coplace/Canva.png"
+        },
+        {
+          "id": 3,
+          "title": "Funcionalidade 03",
+          "description": "Substitua este placeholder pela captura de tela da terceira funcionalidade do projeto.",
           "image": "/projects/coplace/Canva.png"
         }
       ]

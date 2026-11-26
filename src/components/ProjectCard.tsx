@@ -25,7 +25,13 @@ export default function ProjectCard({
 
         <p>{description}</p>
 
-        <button onClick={() => navigate(`/projects/${slug}`)}>
+        <button
+          type="button"
+          onClick={(e) => {
+            e.stopPropagation();
+            navigate(`/projects/${slug}`);
+          }}
+        >
           {t('projectCard.detailsButton')}
         </button>
       </div>

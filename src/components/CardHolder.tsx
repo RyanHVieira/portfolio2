@@ -9,6 +9,7 @@ interface Project {
   description: string;
   image: string;
   slug: string;
+  repoUrl?: string;
 }
 
 interface ProjectHolderProps {

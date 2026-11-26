@@ -46,12 +46,14 @@
     "backLinkAlt": "← Back",
     "noFunctions": "No features available for this project.",
     "viewScreenshot": "Click to view full screenshot",
-    "closeModal": "Close"
+    "closeModal": "Close",
+    "viewRepo": "View on GitHub",
+    "visitSite": "Visit & test site"
   },
   "projects": {
     "coplace": {
       "title": "CoPlace",
-      "description": "Collaborative real-time Pixel Art creation platform. Users can authenticate, discover or create custom rooms using slugs, and draw together on an interactive canvas with a complete color palette.",
+      "description": "Collaborative real-time Pixel Art platform with custom rooms and a shared interactive canvas.",
       "functions": [
         {
           "id": 1,
@@ -75,6 +77,46 @@
           "id": 4,
           "title": "Collaborative Canvas & Color Palette",
           "description": "Real-time interactive pixel grid with a rich color palette, allowing multiple users to draw and create pixel art in synchronization.",
+          "image": "/projects/coplace/Canva.png"
+        }
+      ]
+    },
+    "projetoweb2": {
+      "title": "ProjetoWeb2",
+      "description": "Inventory management system built with a C# back-end and a React front-end."
+    },
+    "ecommerce": {
+      "title": "Ecommerce",
+      "description": "E-commerce project built to refine Spring Boot back-end development skills."
+    },
+    "cs2-storage": {
+      "title": "CS2 Storage",
+      "description": "Inventory bot to automate storing Counter-Strike 2 skins into storage units."
+    },
+    "instagram-debloater": {
+      "title": "Instagram Debloater",
+      "description": "Chromium extension designed to reduce algorithmic feeds and distractions on desktop Instagram."
+    },
+    "web-final": {
+      "title": "Web Final",
+      "description": "Web application deployed on Vercel for live interactive preview and testing in the browser.",
+      "functions": [
+        {
+          "id": 1,
+          "title": "Main Screen",
+          "description": "Replace this placeholder with a screenshot of the project's home page.",
+          "image": "/projects/coplace/Canva.png"
+        },
+        {
+          "id": 2,
+          "title": "Feature 02",
+          "description": "Replace this placeholder with a screenshot of the second feature.",
+          "image": "/projects/coplace/Canva.png"
+        },
+        {
+          "id": 3,
+          "title": "Feature 03",
+          "description": "Replace this placeholder with a screenshot of the third feature.",
           "image": "/projects/coplace/Canva.png"
         }
       ]
