@@ -60,8 +60,17 @@ export default function ProjectHolder({ projects }: ProjectHolderProps) {
           };
 
           return (
-            <div key={project.slug} className={`project-holder-card ${position}`} onClick={() => { setActive(index); resetInterval();}}>
-              <ProjectCard {...localizedProject} />
+            <div
+              key={project.slug}
+              className={`project-holder-card ${position}`}
+              onClick={() => {
+                if (position !== "center") {
+                  setActive(index);
+                  resetInterval();
+                }
+              }}
+            >
+              <ProjectCard {...localizedProject} isActive={position === "center"} />
             </div>
           );
         })}

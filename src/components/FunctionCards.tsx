@@ -1,13 +1,14 @@
 import { useState, useEffect } from "react";
 import { createPortal } from "react-dom";
 import type { ProjectFunction } from "../data/projects";
-import { coplaceFunctions, webFinalFunctions } from "../data/projects";
+import { coplaceFunctions, converteCambioFunctions, pscodeFunctions } from "../data/projects";
 import { useTranslation, useTranslationObject } from "../i18n/useTranslation";
 import "../styles/ProjectDetail.css";
 
 const defaultProjectFunctions: Record<string, ProjectFunction[]> = {
   coplace: coplaceFunctions,
-  "web-final": webFinalFunctions,
+  "converte-cambio": converteCambioFunctions,
+  pscode: pscodeFunctions,
 };
 
 interface FunctionCardsProps {

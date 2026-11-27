@@ -97,27 +97,51 @@
       "title": "Instagram Debloater",
       "description": "Chromium extension designed to reduce algorithmic feeds and distractions on desktop Instagram."
     },
-    "web-final": {
-      "title": "Web Final",
-      "description": "Web application deployed on Vercel for live interactive preview and testing in the browser.",
+    "converte-cambio": {
+      "title": "Currency Converter",
+      "description": "Web application built with Svelte and Dart using the public frankfurter.app API for real-time currency conversion, an interactive historical chart, light/dark themes, and instant Portuguese/English switching.",
       "functions": [
         {
           "id": 1,
-          "title": "Main Screen",
-          "description": "Replace this placeholder with a screenshot of the project's home page.",
-          "image": "/projects/coplace/Canva.png"
+          "title": "Real-Time Conversion & Historical Chart",
+          "description": "Amount input with source and target currency selectors, quick swap button, live unit exchange rate display, and an interactive line chart with an adjustable day-range slider and point-by-point hover inspection.",
+          "image": "/projects/ConverteCambio/ConverteCambio_Home.png"
         },
         {
           "id": 2,
-          "title": "Feature 02",
-          "description": "Replace this placeholder with a screenshot of the second feature.",
-          "image": "/projects/coplace/Canva.png"
+          "title": "Bilingual Support (PT / EN)",
+          "description": "Instant language switching between Portuguese and English from the top-right toggle, translating the entire interface, currency labels, and chart legends.",
+          "image": "/projects/ConverteCambio/ConverteCambio_EN.png"
         },
         {
           "id": 3,
-          "title": "Feature 03",
-          "description": "Replace this placeholder with a screenshot of the third feature.",
-          "image": "/projects/coplace/Canva.png"
+          "title": "Light & Dark Theme",
+          "description": "Built-in theme switcher in the header that toggles smoothly between dark and light modes while preserving clarity and contrast across cards and charts.",
+          "image": "/projects/ConverteCambio/ConverteCambio_Light.png"
+        }
+      ]
+    },
+    "pscode": {
+      "title": "PSCode",
+      "description": "Hardware store catalog and product management web app featuring user authentication, modal product creation with live image preview, and a real-time CRUDL admin panel.",
+      "functions": [
+        {
+          "id": 1,
+          "title": "Login & Authentication Screen",
+          "description": "Split-screen login layout pairing a welcome banner with a sign-in form supporting username, password, remember-me checkbox, sign-up link, and submit/clear actions.",
+          "image": "/projects/PsCode/image1.png"
+        },
+        {
+          "id": 2,
+          "title": "Product Creation with Image Preview",
+          "description": "Modal form to register products with automatic image preview from the provided URL, plus fields for product name, description, price, category, and active status toggle.",
+          "image": "/projects/PsCode/image2.png"
+        },
+        {
+          "id": 3,
+          "title": "Real-Time Catalog & Admin Panel (CRUDL)",
+          "description": "Paginated hardware product table showing thumbnail, name, description, and formatted price alongside an Admin Panel with real-time insert, edit, and delete controls.",
+          "image": "/projects/PsCode/image3.png"
         }
       ]
     }

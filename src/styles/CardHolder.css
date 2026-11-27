@@ -66,6 +66,10 @@
   pointer-events: none;
 }
 
+.project-holder-card:not(.center) .project-card {
+  pointer-events: none;
+}
+
 .project-holder-card.left:hover,
 .project-holder-card.right:hover {
   opacity: 0.8;

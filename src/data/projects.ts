@@ -14,24 +14,45 @@ export interface ProjectFunction {
   image: string;
 }
 
-export const webFinalFunctions: ProjectFunction[] = [
+export const converteCambioFunctions: ProjectFunction[] = [
   {
     id: 1,
-    title: "Tela Principal",
-    description: "Substitua este placeholder pela captura de tela da página inicial do projeto.",
-    image: "/projects/coplace/Canva.png"
+    title: "Conversão em Tempo Real e Gráfico Histórico",
+    description: "Conversor de moedas construído com Svelte e Dart consumindo a API frankfurter.app, com seleção de moedas de origem/destino, inversão rápida, cotação unitária e gráfico interativo com intervalo ajustável de até 30 dias.",
+    image: "/projects/ConverteCambio/ConverteCambio_Home.png"
   },
   {
     id: 2,
-    title: "Funcionalidade 02",
-    description: "Substitua este placeholder pela captura de tela da segunda funcionalidade do projeto.",
-    image: "/projects/coplace/Canva.png"
+    title: "Suporte Bilíngue (PT / EN)",
+    description: "Alternância instantânea de idioma entre Português e Inglês pelo botão no topo da tela, traduzindo títulos, campos do conversor, nomes das moedas e legendas do gráfico.",
+    image: "/projects/ConverteCambio/ConverteCambio_EN.png"
   },
   {
     id: 3,
-    title: "Funcionalidade 03",
-    description: "Substitua este placeholder pela captura de tela da terceira funcionalidade do projeto.",
-    image: "/projects/coplace/Canva.png"
+    title: "Tema Claro e Escuro",
+    description: "Seletor de tema (claro/escuro) integrado à barra superior, adaptando toda a interface e o gráfico de variação cambial mantendo legibilidade e contraste.",
+    image: "/projects/ConverteCambio/ConverteCambio_Light.png"
+  }
+];
+
+export const pscodeFunctions: ProjectFunction[] = [
+  {
+    id: 1,
+    title: "Tela de Login e Autenticação",
+    description: "Página de acesso com layout dividido entre banner de boas-vindas e formulário de login com usuário, senha, opção de lembrar sessão e atalho para cadastro de conta.",
+    image: "/projects/PsCode/image1.png"
+  },
+  {
+    id: 2,
+    title: "Cadastro de Produto com Pré-visualização",
+    description: "Modal para inserção de novos produtos com preview imediato da imagem via URL, campos de nome, descrição, preço, categoria, controle de produto ativo e botões de limpar ou salvar.",
+    image: "/projects/PsCode/image2.png"
+  },
+  {
+    id: 3,
+    title: "Catálogo em Tempo Real e Painel ADM (CRUDL)",
+    description: "Listagem paginada de componentes de hardware com imagem, nome, descrição e preço em tempo real, integrada ao Painel ADM para inserir, editar e excluir produtos.",
+    image: "/projects/PsCode/image3.png"
   }
 ];
 
@@ -70,6 +91,19 @@ export const projects: Project[] = [
     slug: "coplace",
   },
   {
+    title: "Converte Câmbio",
+    description: "Conversor de moedas em tempo real construído com Svelte e Dart usando a API frankfurter.app, com gráfico histórico, tema claro/escuro e suporte PT/EN.",
+    image: "/projects/ConverteCambio/ConverteCambio_Home.png",
+    slug: "converte-cambio",
+    liveUrl: "https://web-final-one-self.vercel.app/",
+  },
+  {
+    title: "PSCode",
+    description: "Aplicação web de loja e gerenciamento de produtos de hardware com autenticação de usuários, catálogo paginado em tempo real e painel administrativo CRUDL.",
+    image: "/projects/PsCode/image1.png",
+    slug: "pscode",
+  },
+  {
     title: "ProjetoWeb2",
     description: "Sistema de gerenciamento de estoque desenvolvido com back-end em C# e front-end em React.",
     image: "/projects/coplace/Canva.png",
@@ -96,12 +130,5 @@ export const projects: Project[] = [
     image: "/projects/coplace/Canva.png",
     slug: "instagram-debloater",
     repoUrl: "https://github.com/RyanHVieira/InstagramDebloater",
-  },
-  {
-    title: "Web Final",
-    description: "Aplicação web publicada na Vercel para visualização e testes interativos diretamente no navegador.",
-    image: "/projects/coplace/Canva.png",
-    slug: "web-final",
-    liveUrl: "https://web-final-one-self.vercel.app/",
   },
 ];

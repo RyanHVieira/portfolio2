@@ -97,27 +97,51 @@
       "title": "Instagram Debloater",
       "description": "Extensão Chromium focada em reduzir recomendações algorítmicas e distrações no Instagram de desktop."
     },
-    "web-final": {
-      "title": "Web Final",
-      "description": "Aplicação web publicada na Vercel para visualização e testes interativos diretamente no navegador.",
+    "converte-cambio": {
+      "title": "Converte Câmbio",
+      "description": "Aplicação web construída com Svelte e Dart consumindo a API pública frankfurter.app para conversão de moedas em tempo real, gráfico histórico interativo, modo claro/escuro e alternância entre Português e Inglês.",
       "functions": [
         {
           "id": 1,
-          "title": "Tela Principal",
-          "description": "Substitua este placeholder pela captura de tela da página inicial do projeto.",
-          "image": "/projects/coplace/Canva.png"
+          "title": "Conversão em Tempo Real e Gráfico Histórico",
+          "description": "Entrada de valor com seleção das moedas de origem e destino, botão de inversão rápida, exibição da cotação atual e gráfico de linha interativo com controle de intervalo de dias e inspeção ponto a ponto.",
+          "image": "/projects/ConverteCambio/ConverteCambio_Home.png"
         },
         {
           "id": 2,
-          "title": "Funcionalidade 02",
-          "description": "Substitua este placeholder pela captura de tela da segunda funcionalidade do projeto.",
-          "image": "/projects/coplace/Canva.png"
+          "title": "Suporte Bilíngue (PT / EN)",
+          "description": "Alternância instantânea de idioma entre Português e Inglês pelo botão no canto superior direito, traduzindo toda a interface, seletores de moeda e legendas do gráfico.",
+          "image": "/projects/ConverteCambio/ConverteCambio_EN.png"
         },
         {
           "id": 3,
-          "title": "Funcionalidade 03",
-          "description": "Substitua este placeholder pela captura de tela da terceira funcionalidade do projeto.",
-          "image": "/projects/coplace/Canva.png"
+          "title": "Tema Claro e Escuro",
+          "description": "Alternador de aparência integrado no cabeçalho que muda entre o tema escuro e o tema claro mantendo contraste e leitura clara dos cards e do gráfico.",
+          "image": "/projects/ConverteCambio/ConverteCambio_Light.png"
+        }
+      ]
+    },
+    "pscode": {
+      "title": "PSCode",
+      "description": "Aplicação web de catálogo e gestão de produtos de hardware com tela de autenticação, formulário modal com pré-visualização de imagem e painel administrativo CRUDL em tempo real.",
+      "functions": [
+        {
+          "id": 1,
+          "title": "Tela de Login e Autenticação",
+          "description": "Interface dividida com mensagem de boas-vindas à esquerda e formulário de login à direita com campos de usuário e senha, opção de lembrar sessão, link para criação de conta e botões de entrar e limpar.",
+          "image": "/projects/PsCode/image1.png"
+        },
+        {
+          "id": 2,
+          "title": "Inserção de Produto com Preview de Imagem",
+          "description": "Modal de cadastro de produtos que exibe automaticamente a imagem a partir do link informado, além de campos para nome, descrição, preço, tipo de produto e controle de produto ativo.",
+          "image": "/projects/PsCode/image2.png"
+        },
+        {
+          "id": 3,
+          "title": "Listagem em Tempo Real e Painel ADM (CRUDL)",
+          "description": "Tabela paginada com imagem, nome, descrição e preço formatado em reais, integrada ao Painel ADM para inserir, excluir e editar produtos com atualização em tempo real.",
+          "image": "/projects/PsCode/image3.png"
         }
       ]
     }

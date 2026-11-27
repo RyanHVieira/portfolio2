@@ -7,6 +7,7 @@ interface ProjectCardProps {
   description: string;
   image: string;
   slug: string;
+  isActive?: boolean;
 }
 
 export default function ProjectCard({
@@ -14,6 +15,7 @@ export default function ProjectCard({
   description,
   image,
   slug,
+  isActive = true,
 }: ProjectCardProps) {
   const navigate = useNavigate();
   const t = useTranslation();
@@ -27,7 +29,10 @@ export default function ProjectCard({
 
         <button
           type="button"
+          tabIndex={isActive ? 0 : -1}
+          aria-disabled={!isActive}
           onClick={(e) => {
+            if (!isActive) return;
             e.stopPropagation();
             navigate(`/projects/${slug}`);
           }}
