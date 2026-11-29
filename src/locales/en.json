@@ -34,16 +34,16 @@
   "contact": {
     "title": "Find me",
     "category": "Contact",
-    "heroText": "Feel free to contact me through the platforms below.",
+    "heroText": "Feel free to contact me!",
     "linkedinAriaLabel": "LinkedIn",
     "gmailAriaLabel": "Gmail",
     "githubAriaLabel": "GitHub"
   },
   "projectDetail": {
-    "backLink": "← Back",
+    "backLink": "Back",
     "notFoundTitle": "Project not found",
     "notFoundDescription": "The requested project does not exist.",
-    "backLinkAlt": "← Back",
+    "backLinkAlt": "Back",
     "noFunctions": "No features available for this project.",
     "viewScreenshot": "Click to view full screenshot",
     "closeModal": "Close",

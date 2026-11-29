@@ -71,6 +71,12 @@ export const technicalSkills: SkillGroup[] = [
         textColor: "#fff",
       },
       {
+        label: ".NET",
+        badge: "N",
+        bgColor: "#2e296d",
+        textColor: "#fff",
+      },
+      {
         label: "Angular",
         badge: "A",
         bgColor: "#ff3e00",
@@ -117,13 +123,7 @@ export const technicalSkills: SkillGroup[] = [
         badge: "P",
         bgColor: "#9999cc",
         textColor: "#fff",
-      },
-      {
-        label: "Webpack",
-        badge: "W",
-        bgColor: "#007acc",
-        textColor: "#fff",
-      },
+      },  
     ],
   },
 ];

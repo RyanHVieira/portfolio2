@@ -34,16 +34,16 @@
   "contact": {
     "title": "Me contate!",
     "category": "Contato",
-    "heroText": "Fique à vontade para me contatar através das plataformas abaixo.",
+    "heroText": "Fique a vontade para me contatar.",
     "linkedinAriaLabel": "LinkedIn",
     "gmailAriaLabel": "Gmail",
     "githubAriaLabel": "GitHub"
   },
   "projectDetail": {
-    "backLink": "← Voltar",
+    "backLink": "Voltar",
     "notFoundTitle": "Projeto não encontrado",
     "notFoundDescription": "O projeto solicitado não existe.",
-    "backLinkAlt": "← Voltar",
+    "backLinkAlt": "Voltar",
     "noFunctions": "Nenhuma funcionalidade disponível para este projeto.",
     "viewScreenshot": "Clique para ampliar a imagem",
     "closeModal": "Fechar",
