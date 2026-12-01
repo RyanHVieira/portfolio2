@@ -93,7 +93,7 @@ export const projects: Project[] = [
   {
     title: "Converte Câmbio",
     description: "Conversor de moedas em tempo real construído com Svelte e Dart usando a API frankfurter.app, com gráfico histórico, tema claro/escuro e suporte PT/EN.",
-    image: "/projects/ConverteCambio/ConverteCambio_Home.png",
+    image: "/projects/ConverteCambio/CC_Logo.png",
     slug: "converte-cambio",
     liveUrl: "https://web-final-one-self.vercel.app/",
   },
